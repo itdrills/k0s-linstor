@@ -4,7 +4,7 @@ Hands-on handbook: building and running Kubernetes with k0s and replicated block
 
 **Free course (English and German):** https://itdrills.com/books/k0s-linstor · German edition: https://it-trainingslager.de/buecher/k0s-linstor
 
-**PDF:** [`k0s-und-linstor.pdf`](k0s-und-linstor.pdf) (147 pages, German)
+This repository holds the companion code: configuration, manifests, Ansible roles and lab recordings. The book itself is not part of it.
 
 ## What it covers
 
@@ -21,7 +21,6 @@ Hands-on handbook: building and running Kubernetes with k0s and replicated block
 
 | Path | Contents |
 |---|---|
-| `buch/` | source of the book (Typst) |
 | `lab/k0sctl.yaml` | cluster description for k0sctl |
 | `lab/netplan/` | storage network of the workers |
 | `lab/linstor/` | mount unit and drbd-reactor configuration for the controller |
@@ -34,18 +33,8 @@ Hands-on handbook: building and running Kubernetes with k0s and replicated block
 
 S3 credentials (`lab/backup/s3.json`, `lab/backup/velero-credentials`) are not in the repository. Chapter 13 shows how to create them.
 
-## Building the PDF yourself
-
-```bash
-typst compile --root . buch/main.typ k0s-und-linstor.pdf
-```
-
 ## Versions
 
 k0s 1.36.6 → 1.37.2, LINSTOR 1.33.3 → 1.35.3, DRBD 9.3.4, drbd-reactor 1.12.0, Piraeus Operator 2.12.0, linstor-csi 1.12.0 → 1.13.1, Velero 1.18.2, kube-prometheus-stack 93.2.2 (Prometheus 3.16, Grafana 13.3), Loki 3.6, Alloy 1.21.
-
-## License
-
-The book is licensed under [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.de). You may freely share the unmodified PDF.
 
 Thomas Zachmann
